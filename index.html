@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#170d24">
-<meta name="description" content="A little heartfelt proposal for Vaishnavi.">
-<title>A Little Proposal for Vaishnavi 💗</title>
+<meta name="description" content="A heartfelt message for Vaishnavi.">
+<title>Something From My Heart, Vaishnavi 💗</title>
 <style>
 :root{--pink:#ff9fc3;--rose:#ff5f9e;--cream:#fff3f7}
 *{box-sizing:border-box}
@@ -15,7 +15,7 @@ body{margin:0;min-height:100vh;font-family:Georgia,"Times New Roman",serif;color
 .float{position:absolute;bottom:-60px;opacity:0;animation:rise linear infinite;filter:drop-shadow(0 0 10px #ff8fb855)}
 @keyframes rise{0%{transform:translateY(0) rotate(0) scale(.7);opacity:0}10%{opacity:.8}90%{opacity:.7}100%{transform:translateY(-115vh) rotate(35deg) scale(1.25);opacity:0}}
 main{position:relative;z-index:1;min-height:100vh;display:grid;place-items:center;padding:30px 16px}
-.card{width:min(700px,100%);text-align:center;padding:clamp(28px,6vw,60px) clamp(20px,6vw,60px);border:1px solid #ffc2d755;border-radius:30px;background:linear-gradient(145deg,#ffffff17,#ffffff08);box-shadow:0 25px 90px #0007,inset 0 1px #ffffff20;backdrop-filter:blur(12px);animation:appear 1s ease both}
+.card{width:min(720px,100%);text-align:center;padding:clamp(28px,6vw,60px) clamp(20px,6vw,60px);border:1px solid #ffc2d755;border-radius:30px;background:linear-gradient(145deg,#ffffff17,#ffffff08);box-shadow:0 25px 90px #0007,inset 0 1px #ffffff20;backdrop-filter:blur(12px);animation:appear 1s ease both}
 @keyframes appear{from{opacity:0;transform:translateY(22px) scale(.98)}to{opacity:1;transform:none}}
 .eyebrow{font:600 11px/1.5 Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#ffc2d9}
 h1{font-size:clamp(42px,10vw,76px);line-height:1.05;margin:18px 0 12px;color:#fff2f7;text-shadow:0 0 28px #ff6fa877;font-weight:normal}
@@ -24,7 +24,8 @@ h1 span{color:#ff9fc3}
 .divider{display:flex;align-items:center;gap:14px;justify-content:center;margin:27px auto;color:#ff9fc3}
 .divider:before,.divider:after{content:"";height:1px;width:65px;background:linear-gradient(90deg,transparent,#ff9fc3)}
 .divider:after{transform:rotate(180deg)}
-.letter{margin:0 auto;max-width:510px;font-size:clamp(17px,3.8vw,21px);line-height:1.85;color:#fff0f5}
+.letter{margin:0 auto;max-width:540px;font-size:clamp(17px,3.8vw,21px);line-height:1.9;color:#fff0f5}
+.letter p{margin:0 0 16px}
 .letter strong{color:#ffb1cc;font-weight:normal}
 .question{margin:32px 0 10px;font-size:clamp(25px,5.5vw,38px);line-height:1.3;color:#fff;font-style:italic}
 .hint{font:12px/1.6 Arial,sans-serif;color:#eec4d3;margin:0 0 22px}
@@ -49,23 +50,22 @@ h1 span{color:#ff9fc3}
 <div id="sky" aria-hidden="true"></div>
 <main>
 <section class="card" aria-labelledby="title">
-  <div class="eyebrow">A heartfelt question, just for you</div>
+  <div class="eyebrow">A little truth I've been wanting to share</div>
   <h1 id="title">Dear <span>Vaishnavi</span> 💗</h1>
-  <div class="subtitle">I made this little page because some things are nicer when said from the heart.</div>
+  <div class="subtitle">Please read this with the same warmth with which I made it.</div>
   <div class="divider">✦ <span class="heart">♥</span> ✦</div>
-  <p class="letter">
-    You bring a little extra happiness to the moments we share.
-    <strong>I've come to admire your smile, your kindness, and the person you are.</strong>
-    I don't want to make this complicated—I just want to be honest about how I feel.
-    I like you, and I'd be really happy if we could make more memories together.
-  </p>
-  <div class="question">Will you be my girlfriend?</div>
-  <p class="hint">Choose whichever answer feels right. No pressure at all. 🌷</p>
-  <div class="buttons" aria-label="Your answer">
-    <button class="choice" id="yes" type="button">YES, I WOULD 💖</button>
-    <button class="choice" id="no" type="button">NO, THANK YOU</button>
+  <div class="letter">
+    <p>I've been wanting to tell you something from my heart. Somewhere along the way, you became a really important person in my life. Your presence can make an ordinary day feel brighter, and even the little moments we share mean a lot to me.</p>
+    <p><strong>I like you—not just for your smile, but for the person you are.</strong> I think about how lucky I am to know you, and I would love to have you as a special part of my journey. I don't expect perfect moments or big promises; I'd just like the chance to care for you, understand you better, support your dreams, and make some lovely memories together.</p>
+    <p>I'm sharing this because you matter to me, and I wanted you to know how I truly feel. Whatever your answer is, I'll respect it. Your happiness and comfort matter too.</p>
   </div>
-  <div class="note" id="note" aria-live="polite">Whatever you choose, thank you for reading my little proposal.</div>
+  <div class="question">Would you like to be a special part of my life, as my girlfriend?</div>
+  <p class="hint">Take your time. Please choose what feels right for you. 🌷</p>
+  <div class="buttons" aria-label="Your answer">
+    <button class="choice" id="yes" type="button">YES 💖</button>
+    <button class="choice" id="no" type="button">NO 🌷</button>
+  </div>
+  <div class="note" id="note" aria-live="polite">Thank you for giving these words a moment of your time.</div>
   <div id="response" aria-live="polite">
     <h2 id="responseTitle"></h2>
     <p id="responseText"></p>
@@ -94,8 +94,8 @@ function showResponse(title,message){
   panel.scrollIntoView({behavior:'smooth',block:'nearest'});
 }
 document.getElementById('yes').addEventListener('click',()=>{
-  document.getElementById('note').textContent='Thank you for making this moment special. 💞';
-  showResponse('You made me so happy! ✨','I’m glad you feel the same. Let’s talk and decide what feels comfortable for both of us.');
+  document.getElementById('note').textContent='This means a lot. Thank you for sharing this moment with me. 💞';
+  showResponse('You made me so happy! ✨','I’m really glad. Let’s take our time, keep talking, and make memories that feel right for both of us.');
   for(let i=0;i<18;i++){
     const el=document.createElement('span');
     el.className='float';el.textContent='💗';
@@ -106,8 +106,8 @@ document.getElementById('yes').addEventListener('click',()=>{
   }
 });
 document.getElementById('no').addEventListener('click',()=>{
-  document.getElementById('note').textContent='Thank you for being honest. I respect your answer and there is no pressure. 🌷';
-  showResponse('Thank you for telling me.','That’s completely okay. I respect how you feel, and I hope things stay comfortable between us.');
+  document.getElementById('note').textContent='Thank you for being honest. I respect your answer, and there is no pressure. 🌷';
+  showResponse('Thank you for telling me.','That’s okay. I respect how you feel, and I hope you always feel comfortable and respected.');
 });
 </script>
 </body>
