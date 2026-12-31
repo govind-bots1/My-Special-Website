@@ -4,66 +4,71 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#170d24">
-<title>For Vaishnavi 💗</title>
+<meta name="description" content="A little heartfelt proposal for Vaishnavi.">
+<title>A Little Proposal for Vaishnavi 💗</title>
 <style>
-:root{--pink:#ff8fb8;--rose:#ff5f9e;--cream:#fff3f7;--ink:#2b1730}
+:root{--pink:#ff9fc3;--rose:#ff5f9e;--cream:#fff3f7}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;min-height:100vh;font-family:Georgia,"Times New Roman",serif;color:var(--cream);background:radial-gradient(ellipse at 50% 10%,#59304f 0%,#25152f 42%,#100b1c 100%);overflow-x:hidden}
+body{margin:0;min-height:100vh;font-family:Georgia,"Times New Roman",serif;color:var(--cream);background:radial-gradient(ellipse at 50% 10%,#653450 0%,#29172f 44%,#100b1c 100%);overflow-x:hidden}
 #sky{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
 .float{position:absolute;bottom:-60px;opacity:0;animation:rise linear infinite;filter:drop-shadow(0 0 10px #ff8fb855)}
-@keyframes rise{0%{transform:translateY(0) rotate(0deg) scale(.7);opacity:0}10%{opacity:.8}90%{opacity:.7}100%{transform:translateY(-115vh) rotate(35deg) scale(1.25);opacity:0}}
+@keyframes rise{0%{transform:translateY(0) rotate(0) scale(.7);opacity:0}10%{opacity:.8}90%{opacity:.7}100%{transform:translateY(-115vh) rotate(35deg) scale(1.25);opacity:0}}
 main{position:relative;z-index:1;min-height:100vh;display:grid;place-items:center;padding:30px 16px}
-.card{width:min(680px,100%);text-align:center;padding:clamp(28px,6vw,58px) clamp(20px,6vw,58px);border:1px solid #ffc2d744;border-radius:30px;background:linear-gradient(145deg,#ffffff14,#ffffff08);box-shadow:0 25px 90px #0007,inset 0 1px #ffffff20;backdrop-filter:blur(12px);animation:appear 1.2s ease both}
-@keyframes appear{from{opacity:0;transform:translateY(25px) scale(.97)}to{opacity:1;transform:none}}
-.eyebrow{font:600 11px/1.4 Arial,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#ffc2d9}
-h1{font-size:clamp(43px,10vw,76px);line-height:1;margin:18px 0 12px;color:#fff2f7;text-shadow:0 0 28px #ff6fa877;font-weight:normal}
+.card{width:min(700px,100%);text-align:center;padding:clamp(28px,6vw,60px) clamp(20px,6vw,60px);border:1px solid #ffc2d755;border-radius:30px;background:linear-gradient(145deg,#ffffff17,#ffffff08);box-shadow:0 25px 90px #0007,inset 0 1px #ffffff20;backdrop-filter:blur(12px);animation:appear 1s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(22px) scale(.98)}to{opacity:1;transform:none}}
+.eyebrow{font:600 11px/1.5 Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#ffc2d9}
+h1{font-size:clamp(42px,10vw,76px);line-height:1.05;margin:18px 0 12px;color:#fff2f7;text-shadow:0 0 28px #ff6fa877;font-weight:normal}
 h1 span{color:#ff9fc3}
-.subtitle{font:14px/1.7 Arial,sans-serif;color:#f4cbd9;letter-spacing:.04em}
+.subtitle{font:14px/1.7 Arial,sans-serif;color:#f4cbd9;letter-spacing:.03em}
 .divider{display:flex;align-items:center;gap:14px;justify-content:center;margin:27px auto;color:#ff9fc3}
 .divider:before,.divider:after{content:"";height:1px;width:65px;background:linear-gradient(90deg,transparent,#ff9fc3)}
 .divider:after{transform:rotate(180deg)}
-.letter{margin:0 auto;max-width:490px;font-size:clamp(17px,3.8vw,21px);line-height:1.8;color:#fff0f5}
+.letter{margin:0 auto;max-width:510px;font-size:clamp(17px,3.8vw,21px);line-height:1.85;color:#fff0f5}
 .letter strong{color:#ffb1cc;font-weight:normal}
-.question{margin:32px 0 20px;font-size:clamp(24px,5vw,34px);color:#fff;font-style:italic}
-.buttons{display:flex;justify-content:center;gap:13px;flex-wrap:wrap;margin-top:20px}
-button{border:0;border-radius:999px;padding:14px 27px;font:700 14px Arial,sans-serif;cursor:pointer;transition:transform .2s,box-shadow .2s}
-button:hover{transform:translateY(-3px)}
-#yes{background:linear-gradient(135deg,#ffb2cf,#ff629d);color:#3b1028;box-shadow:0 8px 28px #ff5f9e55}
-#no{background:#ffffff12;border:1px solid #ffffff40;color:#ffe8f0}
-.note{min-height:28px;margin:20px 0 0;font:13px/1.6 Arial,sans-serif;color:#ffd4e2}
+.question{margin:32px 0 10px;font-size:clamp(25px,5.5vw,38px);line-height:1.3;color:#fff;font-style:italic}
+.hint{font:12px/1.6 Arial,sans-serif;color:#eec4d3;margin:0 0 22px}
+.buttons{display:flex;justify-content:center;align-items:stretch;gap:16px;flex-wrap:wrap;margin:20px auto 0;max-width:420px}
+.choice{flex:1 1 155px;min-height:54px;border-radius:16px;padding:15px 20px;font:700 15px Arial,sans-serif;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.choice:hover{transform:translateY(-3px)}
+.choice:focus-visible{outline:3px solid white;outline-offset:4px}
+#yes{background:linear-gradient(135deg,#ffc1d8,#ff629d);color:#3b1028;box-shadow:0 8px 28px #ff5f9e55;border:1px solid #ffd8e6}
+#no{background:#ffffff12;border:1px solid #ffffff65;color:#ffe8f0}
+.note{min-height:28px;margin:22px 0 0;font:13px/1.7 Arial,sans-serif;color:#ffd4e2}
+#response{display:none;margin:24px auto 0;padding:22px;border-radius:20px;background:#ff9fc31a;border:1px solid #ffb2cf55;animation:appear .6s ease both}
+#response h2{font-size:clamp(25px,5vw,32px);font-weight:normal;color:#ffd0e0;margin:0 0 10px}
+#response p{font:15px/1.7 Arial,sans-serif;color:#ffedf3;margin:0}
 .footer{margin-top:34px;font:11px Arial,sans-serif;letter-spacing:.15em;color:#dba9bd}
 .heart{display:inline-block;animation:beat 1.3s ease-in-out infinite}
 @keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.2)}}
-#surprise{display:none;margin:24px auto 0;padding:22px;border-radius:20px;background:#ff9fc31a;border:1px solid #ffb2cf55;animation:appear .7s ease both}
-#surprise h2{font-size:30px;font-weight:normal;color:#ffd0e0;margin:0 0 10px}
-#surprise p{font:15px/1.7 Arial,sans-serif;color:#ffedf3;margin:0}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+@media(max-width:420px){.buttons{flex-direction:column}.choice{width:100%}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
 <div id="sky" aria-hidden="true"></div>
 <main>
 <section class="card" aria-labelledby="title">
-  <div class="eyebrow">A little something, just for you</div>
-  <h1 id="title">Hey, <span>Vaishnavi</span> 💗</h1>
-  <div class="subtitle">I made this little corner of the internet with you in mind.</div>
+  <div class="eyebrow">A heartfelt question, just for you</div>
+  <h1 id="title">Dear <span>Vaishnavi</span> 💗</h1>
+  <div class="subtitle">I made this little page because some things are nicer when said from the heart.</div>
   <div class="divider">✦ <span class="heart">♥</span> ✦</div>
   <p class="letter">
-    Some people make an ordinary day feel a little brighter.
-    <strong>You have that kind of smile and energy.</strong>
-    I wanted to tell you something honestly, in my own little way:
-    I really like you, and I'd love to get to know you even better.
+    You bring a little extra happiness to the moments we share.
+    <strong>I've come to admire your smile, your kindness, and the person you are.</strong>
+    I don't want to make this complicated—I just want to be honest about how I feel.
+    I like you, and I'd be really happy if we could make more memories together.
   </p>
-  <div class="question">Would you like to go on a date with me?</div>
-  <div class="buttons">
-    <button id="yes" type="button">Yes, I'd like that 💖</button>
-    <button id="no" type="button">I'd rather not</button>
+  <div class="question">Will you be my girlfriend?</div>
+  <p class="hint">Choose whichever answer feels right. No pressure at all. 🌷</p>
+  <div class="buttons" aria-label="Your answer">
+    <button class="choice" id="yes" type="button">YES, I WOULD 💖</button>
+    <button class="choice" id="no" type="button">NO, THANK YOU</button>
   </div>
-  <div class="note" id="note" aria-live="polite">Whatever your answer, thank you for reading this. 🌷</div>
-  <div id="surprise">
-    <h2>That made my day! ✨</h2>
-    <p>Thank you, Vaishnavi. Let's choose a day and do something nice together. 💗</p>
+  <div class="note" id="note" aria-live="polite">Whatever you choose, thank you for reading my little proposal.</div>
+  <div id="response" aria-live="polite">
+    <h2 id="responseTitle"></h2>
+    <p id="responseText"></p>
   </div>
   <div class="footer">MADE WITH <span class="heart">♥</span> & A LITTLE COURAGE</div>
 </section>
@@ -81,10 +86,16 @@ for(let i=0;i<30;i++){
   el.style.animationDelay=(-Math.random()*20)+'s';
   sky.appendChild(el);
 }
+function showResponse(title,message){
+  const panel=document.getElementById('response');
+  document.getElementById('responseTitle').textContent=title;
+  document.getElementById('responseText').textContent=message;
+  panel.style.display='block';
+  panel.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
 document.getElementById('yes').addEventListener('click',()=>{
-  document.getElementById('surprise').style.display='block';
-  document.getElementById('note').textContent='A little happy dance is happening somewhere right now. 💞';
-  document.getElementById('surprise').scrollIntoView({behavior:'smooth',block:'nearest'});
+  document.getElementById('note').textContent='Thank you for making this moment special. 💞';
+  showResponse('You made me so happy! ✨','I’m glad you feel the same. Let’s talk and decide what feels comfortable for both of us.');
   for(let i=0;i<18;i++){
     const el=document.createElement('span');
     el.className='float';el.textContent='💗';
@@ -95,7 +106,8 @@ document.getElementById('yes').addEventListener('click',()=>{
   }
 });
 document.getElementById('no').addEventListener('click',()=>{
-  document.getElementById('note').textContent='Thank you for being honest. No pressure at all, and I wish you the best. 🌷';
+  document.getElementById('note').textContent='Thank you for being honest. I respect your answer and there is no pressure. 🌷';
+  showResponse('Thank you for telling me.','That’s completely okay. I respect how you feel, and I hope things stay comfortable between us.');
 });
 </script>
 </body>
