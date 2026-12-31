@@ -1,114 +1,101 @@
 <!doctype html>
-<html lang="en">
+<html lang="hi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#170d24">
-<meta name="description" content="A heartfelt message for Vaishnavi.">
-<title>Something From My Heart, Vaishnavi 💗</title>
+<title>Vaishnavi ke liye 💗</title>
 <style>
 :root{--pink:#ff9fc3;--rose:#ff5f9e;--cream:#fff3f7}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;min-height:100vh;font-family:Georgia,"Times New Roman",serif;color:var(--cream);background:radial-gradient(ellipse at 50% 10%,#653450 0%,#29172f 44%,#100b1c 100%);overflow-x:hidden}
+body{margin:0;min-height:100vh;font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;color:var(--cream);background:radial-gradient(ellipse at 50% 8%,#713b5c,#29172f 48%,#100b1c);overflow-x:hidden}
 #sky{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
-.float{position:absolute;bottom:-60px;opacity:0;animation:rise linear infinite;filter:drop-shadow(0 0 10px #ff8fb855)}
-@keyframes rise{0%{transform:translateY(0) rotate(0) scale(.7);opacity:0}10%{opacity:.8}90%{opacity:.7}100%{transform:translateY(-115vh) rotate(35deg) scale(1.25);opacity:0}}
-main{position:relative;z-index:1;min-height:100vh;display:grid;place-items:center;padding:30px 16px}
-.card{width:min(720px,100%);text-align:center;padding:clamp(28px,6vw,60px) clamp(20px,6vw,60px);border:1px solid #ffc2d755;border-radius:30px;background:linear-gradient(145deg,#ffffff17,#ffffff08);box-shadow:0 25px 90px #0007,inset 0 1px #ffffff20;backdrop-filter:blur(12px);animation:appear 1s ease both}
-@keyframes appear{from{opacity:0;transform:translateY(22px) scale(.98)}to{opacity:1;transform:none}}
-.eyebrow{font:600 11px/1.5 Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#ffc2d9}
-h1{font-size:clamp(42px,10vw,76px);line-height:1.05;margin:18px 0 12px;color:#fff2f7;text-shadow:0 0 28px #ff6fa877;font-weight:normal}
+.float{position:absolute;bottom:-55px;opacity:0;animation:rise linear infinite;filter:drop-shadow(0 0 9px #ff8fb855)}
+@keyframes rise{0%{transform:translateY(0) rotate(0) scale(.7);opacity:0}12%{opacity:.8}90%{opacity:.7}100%{transform:translateY(-115vh) rotate(35deg) scale(1.2);opacity:0}}
+main{position:relative;z-index:1;min-height:100vh;display:grid;place-items:center;padding:24px 14px}
+.card{width:min(680px,100%);text-align:center;padding:clamp(25px,6vw,55px) clamp(18px,5vw,48px);border:1px solid #ffc2d766;border-radius:28px;background:linear-gradient(145deg,#ffffff19,#ffffff08);box-shadow:0 25px 90px #0007,inset 0 1px #ffffff20;backdrop-filter:blur(12px);animation:appear .65s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(18px) scale(.98)}to{opacity:1;transform:none}}
+.page{display:none}.page.active{display:block}
+.eyebrow{font:700 11px/1.5 Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#ffc2d9}
+h1{font-size:clamp(37px,9vw,65px);line-height:1.12;margin:18px 0;color:#fff2f7;text-shadow:0 0 25px #ff6fa877;font-weight:700}
 h1 span{color:#ff9fc3}
-.subtitle{font:14px/1.7 Arial,sans-serif;color:#f4cbd9;letter-spacing:.03em}
-.divider{display:flex;align-items:center;gap:14px;justify-content:center;margin:27px auto;color:#ff9fc3}
-.divider:before,.divider:after{content:"";height:1px;width:65px;background:linear-gradient(90deg,transparent,#ff9fc3)}
-.divider:after{transform:rotate(180deg)}
-.letter{margin:0 auto;max-width:540px;font-size:clamp(17px,3.8vw,21px);line-height:1.9;color:#fff0f5}
-.letter p{margin:0 0 16px}
-.letter strong{color:#ffb1cc;font-weight:normal}
-.question{margin:32px 0 10px;font-size:clamp(25px,5.5vw,38px);line-height:1.3;color:#fff;font-style:italic}
-.hint{font:12px/1.6 Arial,sans-serif;color:#eec4d3;margin:0 0 22px}
-.buttons{display:flex;justify-content:center;align-items:stretch;gap:16px;flex-wrap:wrap;margin:20px auto 0;max-width:420px}
-.choice{flex:1 1 155px;min-height:54px;border-radius:16px;padding:15px 20px;font:700 15px Arial,sans-serif;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
-.choice:hover{transform:translateY(-3px)}
-.choice:focus-visible{outline:3px solid white;outline-offset:4px}
-#yes{background:linear-gradient(135deg,#ffc1d8,#ff629d);color:#3b1028;box-shadow:0 8px 28px #ff5f9e55;border:1px solid #ffd8e6}
-#no{background:#ffffff12;border:1px solid #ffffff65;color:#ffe8f0}
-.note{min-height:28px;margin:22px 0 0;font:13px/1.7 Arial,sans-serif;color:#ffd4e2}
-#response{display:none;margin:24px auto 0;padding:22px;border-radius:20px;background:#ff9fc31a;border:1px solid #ffb2cf55;animation:appear .6s ease both}
-#response h2{font-size:clamp(25px,5vw,32px);font-weight:normal;color:#ffd0e0;margin:0 0 10px}
-#response p{font:15px/1.7 Arial,sans-serif;color:#ffedf3;margin:0}
-.footer{margin-top:34px;font:11px Arial,sans-serif;letter-spacing:.15em;color:#dba9bd}
-.heart{display:inline-block;animation:beat 1.3s ease-in-out infinite}
+h2{font-size:clamp(25px,6vw,36px);color:#ffd0e0;margin:12px 0 18px}
+p{font-size:clamp(16px,3.8vw,19px);line-height:1.9;color:#fff0f5;margin:14px auto;max-width:540px}
+strong{color:#ffb1cc}
+.divider{margin:22px auto;color:#ff9fc3;font-size:22px}
+.question{font-size:clamp(24px,5.5vw,34px);font-weight:700;line-height:1.4;color:#fff;margin:26px 0 12px}
+.hint{font-size:13px;color:#eec4d3}
+.buttons{display:flex;justify-content:center;gap:13px;flex-wrap:wrap;margin:24px auto 8px}
+button,.linkbtn{display:inline-flex;justify-content:center;align-items:center;min-height:50px;border-radius:15px;padding:13px 22px;font:700 15px system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s}
+button:hover,.linkbtn:hover{transform:translateY(-3px)}
+button:focus-visible,.linkbtn:focus-visible{outline:3px solid white;outline-offset:4px}
+.primary{background:linear-gradient(135deg,#ffc1d8,#ff629d);color:#3b1028;border:1px solid #ffd8e6;box-shadow:0 8px 26px #ff5f9e55}
+.secondary{background:#ffffff12;border:1px solid #ffffff70;color:#ffe8f0}
+.linkbtn{background:#ffffff12;border:1px solid #ffb2cf88;color:#ffe8f0;margin-top:14px}
+.footer{margin-top:30px;font:11px Arial,sans-serif;letter-spacing:.12em;color:#dba9bd}
+.heart{display:inline-block;animation:beat 1.25s ease-in-out infinite}
 @keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.2)}}
-@media(max-width:420px){.buttons{flex-direction:column}.choice{width:100%}}
+@media(max-width:420px){.buttons{flex-direction:column}.buttons button{width:100%}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
 <div id="sky" aria-hidden="true"></div>
-<main>
-<section class="card" aria-labelledby="title">
-  <div class="eyebrow">A little truth I've been wanting to share</div>
-  <h1 id="title">Dear <span>Vaishnavi</span> 💗</h1>
-  <div class="subtitle">Please read this with the same warmth with which I made it.</div>
-  <div class="divider">✦ <span class="heart">♥</span> ✦</div>
-  <div class="letter">
-    <p>I've been wanting to tell you something from my heart. Somewhere along the way, you became a really important person in my life. Your presence can make an ordinary day feel brighter, and even the little moments we share mean a lot to me.</p>
-    <p><strong>I like you—not just for your smile, but for the person you are.</strong> I think about how lucky I am to know you, and I would love to have you as a special part of my journey. I don't expect perfect moments or big promises; I'd just like the chance to care for you, understand you better, support your dreams, and make some lovely memories together.</p>
-    <p>I'm sharing this because you matter to me, and I wanted you to know how I truly feel. Whatever your answer is, I'll respect it. Your happiness and comfort matter too.</p>
-  </div>
-  <div class="question">Would you like to be a special part of my life, as my girlfriend?</div>
-  <p class="hint">Take your time. Please choose what feels right for you. 🌷</p>
-  <div class="buttons" aria-label="Your answer">
-    <button class="choice" id="yes" type="button">YES 💖</button>
-    <button class="choice" id="no" type="button">NO 🌷</button>
-  </div>
-  <div class="note" id="note" aria-live="polite">Thank you for giving these words a moment of your time.</div>
-  <div id="response" aria-live="polite">
-    <h2 id="responseTitle"></h2>
-    <p id="responseText"></p>
-  </div>
-  <div class="footer">MADE WITH <span class="heart">♥</span> & A LITTLE COURAGE</div>
+<main><section class="card">
+<section class="page active" id="page1">
+<div class="eyebrow">Ek chhoti si baat, sirf tumhare liye</div>
+<h1>Hey <span>Vaishnavi</span> 💗</h1>
+<div class="divider">✦ <span class="heart">♥</span> ✦</div>
+<p>Sabse pehle, ek baat bolun? 😊</p>
+<p>Maine ye chhoti si website tumhare liye banayi hai. Isme jo bhi likha hai, woh dil se likha hai. Toh aaram se padhna… jaldi bilkul nahi hai.</p>
+<p><strong>Kuch kehna tha tumse, aur socha is baar thoda special tareeke se kahun. 🌷</strong></p>
+<div class="buttons"><button class="primary" onclick="showPage('page2')">Achha, aage bolo 💌</button></div>
 </section>
-</main>
+<section class="page" id="page2">
+<div class="eyebrow">Ab dil ki baat ❤️</div>
+<h1>Vaishnavi, <span>sunogi?</span></h1>
+<div class="divider">♡ ✦ ♡</div>
+<p>Pata nahi kab, lekin tum meri life ka ek bahut important hissa ban gayi ho. Tumse baat hoti hai toh din achha lagne lagta hai, aur tumhari chhoti-chhoti baatein bhi yaad reh jaati hain.</p>
+<p>Main tumhe sach mein pasand karta hoon. Sirf tumhari smile nahi, balki tumhara nature, tumhari baatein aur tum jis tarah ki insaan ho, woh sab mere liye special hai.</p>
+<p><strong>Main chahta hoon ki hum ek dusre ko aur achhe se samjhein, ek dusre ke saath khushiyan share karein aur khoobsurat memories banayein.</strong></p>
+<p>Isliye aaj himmat karke pooch raha hoon…</p>
+<div class="question">Kya tum meri girlfriend banogi? 💗</div>
+<div class="buttons">
+<button class="primary" onclick="showPage('page3')">Love you too 💖</button>
+<button class="secondary" onclick="showPage('page4')">Not interested</button>
+</div>
+<p class="hint">Jo bhi tumhara jawab ho, main uski respect karunga. 🌸</p>
+</section>
+<section class="page" id="page3">
+<div class="eyebrow">Ek nayi kahaani ki shuruaat?</div>
+<h1>Yayyy, <span>Vaishnavi!</span> 💞</h1>
+<div class="divider"><span class="heart">♥</span> ✨ <span class="heart">♥</span></div>
+<p>Agar tumne dil se YES kaha hai, toh mere liye ye moment bahut special hai. Thank you meri feelings ko samajhne ke liye.</p>
+<p>Ab hamari story ka matlab sirf bade-bade promises nahi—chhoti si care, hasi-mazaak, ek dusre ki baat sunna, mushkil waqt mein support karna aur har din ek dusre ko thoda aur samajhna hai.</p>
+<p><strong>Main chahta hoon ki hamari kahaani pyaar ke saath-saath respect, trust aur dosti se bhi bhari ho.</strong></p>
+<p>Chalo, dheere-dheere apni beautiful story likhte hain. 🌷</p>
+<div class="question">Tumhari smile hamesha bani rahe. 💗</div>
+<p>— Tumhara Govind</p>
+<a class="linkbtn" href="https://govind-bots.github.io/About-webside/" target="_blank" rel="noopener">Hamari special website bhi dekho ✨</a>
+</section>
+<section class="page" id="page4">
+<div class="eyebrow">Tumhara jawab, meri respect</div>
+<h1><span>Koi baat nahi</span>, Vaishnavi 🌷</h1>
+<div class="divider">♡ ✦ ♡</div>
+<p>Main tumhe pasand karta hoon, isliye apni feelings batayi. Lekin main nahi chahta ki tum kisi pressure mein aakar haan kaho.</p>
+<p><strong>Tumhara khush aur comfortable rehna mere liye important hai.</strong> Agar tumhari feelings same nahi hain, toh main tumhare jawab ki respect karunga.</p>
+<p>Thank you meri baat padhne ke liye. Tumhare liye dil se best wishes. 💗</p>
+<p>— Tumhara Govind</p>
+<a class="linkbtn" href="https://govind-bots.github.io/About-webside/" target="_blank" rel="noopener">Meri purani special website dekho ✨</a>
+<div class="buttons"><button class="secondary" onclick="showPage('page1')">Wapas shuru se dekho</button></div>
+</section>
+<div class="footer">MADE WITH <span class="heart">♥</span> BY GOVIND</div>
+</section></main>
 <script>
 const sky=document.getElementById('sky');
 const symbols=['♥','♡','✿','✧','🌸'];
-for(let i=0;i<30;i++){
-  const el=document.createElement('span');
-  el.className='float';
-  el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
-  el.style.left=Math.random()*100+'%';
-  el.style.fontSize=(13+Math.random()*20)+'px';
-  el.style.animationDuration=(9+Math.random()*13)+'s';
-  el.style.animationDelay=(-Math.random()*20)+'s';
-  sky.appendChild(el);
-}
-function showResponse(title,message){
-  const panel=document.getElementById('response');
-  document.getElementById('responseTitle').textContent=title;
-  document.getElementById('responseText').textContent=message;
-  panel.style.display='block';
-  panel.scrollIntoView({behavior:'smooth',block:'nearest'});
-}
-document.getElementById('yes').addEventListener('click',()=>{
-  document.getElementById('note').textContent='This means a lot. Thank you for sharing this moment with me. 💞';
-  showResponse('You made me so happy! ✨','I’m really glad. Let’s take our time, keep talking, and make memories that feel right for both of us.');
-  for(let i=0;i<18;i++){
-    const el=document.createElement('span');
-    el.className='float';el.textContent='💗';
-    el.style.left=(35+Math.random()*30)+'%';
-    el.style.bottom='10%';el.style.fontSize=(18+Math.random()*18)+'px';
-    el.style.animationDuration=(3+Math.random()*2)+'s';
-    sky.appendChild(el);setTimeout(()=>el.remove(),5500);
-  }
-});
-document.getElementById('no').addEventListener('click',()=>{
-  document.getElementById('note').textContent='Thank you for being honest. I respect your answer, and there is no pressure. 🌷';
-  showResponse('Thank you for telling me.','That’s okay. I respect how you feel, and I hope you always feel comfortable and respected.');
-});
+for(let i=0;i<28;i++){const el=document.createElement('span');el.className='float';el.textContent=symbols[Math.floor(Math.random()*symbols.length)];el.style.left=Math.random()*100+'%';el.style.fontSize=(13+Math.random()*20)+'px';el.style.animationDuration=(9+Math.random()*13)+'s';el.style.animationDelay=(-Math.random()*20)+'s';sky.appendChild(el)}
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo({top:0,behavior:'smooth'})}
 </script>
 </body>
 </html>
