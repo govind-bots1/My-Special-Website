@@ -1,108 +1,70 @@
 <!doctype html>
-<html lang="hi">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#170d24">
-<title>Vaishnavi ke liye 💗</title>
+<meta name="theme-color" content="#090b25">
+<title>My Special Girl, Vaishnavi ✨ Happy New Year 2027</title>
 <style>
-:root{--pink:#ff9fc3;--rose:#ff5f9e;--cream:#fff3f7}
+:root{--gold:#ffe7a3;--pink:#ffb6d9;--lav:#c9b8ff}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;color:var(--cream);background:radial-gradient(ellipse at 50% 8%,#713b5c,#29172f 48%,#100b1c);overflow-x:hidden}
-#sky{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
-.float{position:absolute;bottom:-55px;opacity:0;animation:rise linear infinite;filter:drop-shadow(0 0 9px #ff8fb855)}
-@keyframes rise{0%{transform:translateY(0) rotate(0) scale(.7);opacity:0}12%{opacity:.8}90%{opacity:.7}100%{transform:translateY(-115vh) rotate(35deg) scale(1.2);opacity:0}}
-main{position:relative;z-index:1;min-height:100vh;display:grid;place-items:center;padding:24px 14px}
-.card{width:min(680px,100%);text-align:center;padding:clamp(25px,6vw,55px) clamp(18px,5vw,48px);border:1px solid #ffc2d766;border-radius:28px;background:linear-gradient(145deg,#ffffff19,#ffffff08);box-shadow:0 25px 90px #0007,inset 0 1px #ffffff20;backdrop-filter:blur(12px);animation:appear .65s ease both}
-@keyframes appear{from{opacity:0;transform:translateY(18px) scale(.98)}to{opacity:1;transform:none}}
-.page{display:none}.page.active{display:block}
-.eyebrow{font:700 11px/1.5 Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#ffc2d9}
-h1{font-size:clamp(37px,9vw,65px);line-height:1.12;margin:18px 0;color:#fff2f7;text-shadow:0 0 25px #ff6fa877;font-weight:700}
-h1 span{color:#ff9fc3}
-h2{font-size:clamp(25px,6vw,36px);color:#ffd0e0;margin:12px 0 18px}
-p{font-size:clamp(16px,3.8vw,19px);line-height:1.9;color:#fff0f5;margin:14px auto;max-width:540px}
-strong{color:#ffb1cc}
-.divider{margin:22px auto;color:#ff9fc3;font-size:22px}
-.question{font-size:clamp(24px,5.5vw,34px);font-weight:700;line-height:1.4;color:#fff;margin:26px 0 12px}
-.hint{font-size:13px;color:#eec4d3}
-.buttons{display:flex;justify-content:center;gap:13px;flex-wrap:wrap;margin:24px auto 8px}
-button,.linkbtn{display:inline-flex;justify-content:center;align-items:center;min-height:50px;border-radius:15px;padding:13px 22px;font:700 15px system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s}
-button:hover,.linkbtn:hover{transform:translateY(-3px)}
-button:focus-visible,.linkbtn:focus-visible{outline:3px solid white;outline-offset:4px}
-.primary{background:linear-gradient(135deg,#ffc1d8,#ff629d);color:#3b1028;border:1px solid #ffd8e6;box-shadow:0 8px 26px #ff5f9e55}
-.secondary{background:#ffffff12;border:1px solid #ffffff70;color:#ffe8f0}
-.linkbtn{background:#ffffff12;border:1px solid #ffb2cf88;color:#ffe8f0;margin-top:14px}
-.footer{margin-top:30px;font:11px Arial,sans-serif;letter-spacing:.12em;color:#dba9bd}
-.heart{display:inline-block;animation:beat 1.25s ease-in-out infinite}
-@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.2)}}
-@media(max-width:420px){.buttons{flex-direction:column}.buttons button{width:100%}}
+html{min-height:100%;scroll-behavior:smooth}
+body{margin:0;min-height:100vh;overflow-x:hidden;color:#fff8f0;font-family:Georgia,"Times New Roman",serif;background:radial-gradient(ellipse at 50% 0%,#34245e 0%,#15163d 42%,#080b20 100%)}
+#stars{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;box-shadow:0 0 9px 2px #fff9;animation:twinkle 2.5s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.2;transform:scale(.6)}to{opacity:1;transform:scale(1.5)}}
+.glow{position:fixed;width:360px;height:360px;border-radius:50%;filter:blur(90px);opacity:.17;pointer-events:none}
+.glow.one{background:#ff70bd;top:5%;left:-170px}.glow.two{background:#756bff;right:-180px;bottom:0}
+main{position:relative;z-index:1;min-height:100vh;display:grid;place-items:center;padding:28px 16px}
+.card{width:min(760px,100%);padding:clamp(28px,6vw,62px) clamp(20px,6vw,58px);text-align:center;border:1px solid #ffe5bd55;border-radius:32px;background:linear-gradient(145deg,#ffffff16,#ffffff08);box-shadow:0 24px 100px #0008,inset 0 1px #ffffff2b;backdrop-filter:blur(13px);animation:riseIn 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes riseIn{from{opacity:0;transform:translateY(28px) scale(.97)}to{opacity:1;transform:none}}
+.kicker{font:700 11px/1.6 Arial,sans-serif;letter-spacing:.34em;text-transform:uppercase;color:#f6d8a1}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(43px,10vw,82px);line-height:1.02;letter-spacing:-.045em;margin:22px 0 10px;background:linear-gradient(110deg,#fff5d7 5%,#ffc3df 45%,#d6caff 90%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 8px 35px #ffb8df22}
+.year{display:block;font:800 clamp(70px,18vw,145px)/.95 system-ui,sans-serif;letter-spacing:.04em;color:transparent;-webkit-text-stroke:1.5px #ffe5ac;background:linear-gradient(180deg,#fff4ca,#ffb9d9 58%,#a99aff);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 0 22px #ffca8b55);animation:yearGlow 3s ease-in-out infinite alternate}
+@keyframes yearGlow{from{filter:drop-shadow(0 0 10px #ffca8b33)}to{filter:drop-shadow(0 0 28px #ffca8baa)}}
+.line{width:100px;height:1px;margin:26px auto;background:linear-gradient(90deg,transparent,#ffe4ad,transparent)}
+h2{font-size:clamp(22px,5vw,32px);font-weight:400;color:#ffe4bd;margin:20px 0}
+p{max-width:590px;margin:16px auto;color:#f7efff;font-size:clamp(16px,3.8vw,19px);line-height:1.85}
+.highlight{color:#ffd4e8;font-style:italic}
+.signature{margin-top:30px;color:#ffe0ac;font-size:19px;font-style:italic}
+button{margin-top:28px;padding:15px 26px;border:1px solid #ffe8c9;border-radius:999px;background:linear-gradient(110deg,#ffe8b8,#ffb9d8 55%,#c9bbff);color:#21152e;font:700 14px system-ui,sans-serif;letter-spacing:.04em;cursor:pointer;box-shadow:0 9px 30px #eab6e744;transition:transform .2s,box-shadow .2s}
+button:hover{transform:translateY(-3px);box-shadow:0 13px 38px #eab6e777}
+button:focus-visible{outline:3px solid white;outline-offset:5px}
+#extra{display:none;animation:riseIn .8s ease both}
+#extra.show{display:block}
+.footer{margin-top:38px;font:10px Arial,sans-serif;letter-spacing:.23em;color:#bcb5d9}
+.spark{position:fixed;z-index:2;pointer-events:none;width:5px;height:5px;border-radius:50%;animation:burst 1.8s ease-out forwards}
+@keyframes burst{0%{opacity:1;transform:translate(0,0) scale(1)}100%{opacity:0;transform:translate(var(--x),var(--y)) scale(.15)}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div id="sky" aria-hidden="true"></div>
-<main><section class="card">
-<section class="page active" id="page1">
-<div class="eyebrow">Ek chhoti si baat, sirf tumhare liye</div>
-<h1>Hey <span>Vaishnavi</span> 💗</h1>
-<div class="divider">✦ <span class="heart">♥</span> ✦</div>
-<p>Sabse pehle, ek baat bolun? 😊</p>
-<p>Maine ye chhoti si website tumhare liye banayi hai. Isme jo bhi likha hai, woh dil se likha hai. Toh aaram se padhna… jaldi bilkul nahi hai.</p>
-<p><strong>Kuch kehna tha tumse, aur socha is baar thoda special tareeke se kahun. 🌷</strong></p>
-<div class="buttons"><button class="secondary" onclick="goBack()">← Back</button><button class="primary" onclick="showPage('page2')">Click here 💌</button></div>
-</section>
-<section class="page" id="page2">
-<div class="eyebrow">Ab dil ki baat ❤️</div>
-<h1>Vaishnavi, <span>sunogi?</span></h1>
-<div class="divider">♡ ✦ ♡</div>
-<p>Pata nahi kab, lekin tum meri life ka ek bahut important hissa ban gayi ho. Tumse baat hoti hai toh din achha lagne lagta hai, aur tumhari chhoti-chhoti baatein bhi yaad reh jaati hain.</p>
-<p>Main tumhe sach mein pasand karta hoon. Sirf tumhari smile nahi, balki tumhara nature, tumhari baatein aur tum jis tarah ki insaan ho, woh sab mere liye special hai.</p>
-<p><strong>Main chahta hoon ki hum ek dusre ko aur achhe se samjhein, ek dusre ke saath khushiyan share karein aur khoobsurat memories banayein.</strong></p>
-<p>Isliye aaj himmat karke pooch raha hoon…</p>
-<div class="question">Kya tum meri vaishnavi banogi? 💗</div>
-<div class="buttons">
-<button class="secondary" onclick="goBack()">← Back</button>
-<button class="primary" onclick="showPage('page3')">Love you too 💖</button>
-<button class="secondary" onclick="showPage('page4')">Not interested</button>
+<div id="stars" aria-hidden="true"></div><div class="glow one"></div><div class="glow two"></div>
+<main><article class="card">
+<div class="kicker">A little New Year surprise for you</div>
+<h1>My Special Girl,<br>Vaishnavi</h1>
+<div class="year">2027</div>
+<div class="line"></div>
+<h2>✨ Happy New Year! ✨</h2>
+<p>May this new year bring you endless happiness, beautiful memories, good health and countless reasons to smile.</p>
+<p>May every day of 2027 open a new door of hope, every challenge make you stronger, and every little moment remind you how wonderful life can be.</p>
+<p class="highlight">I hope this year is kind to you, brings out the very best in you, and takes you closer to everything your heart is wishing for.</p>
+<button type="button" id="wishButton" onclick="showWish()">Open your 2027 wishes ✨</button>
+<div id="extra">
+<div class="line"></div>
+<p>Keep believing in yourself, keep learning new things, and keep doing amazing work. May you achieve something you are truly proud of this year.</p>
+<p>May all your dreams find their way to reality, may your efforts turn into success, and may your days be filled with peace, confidence and lovely surprises.</p>
+<p><strong style="color:#ffe4b5">Wishing you a bright, magical and unforgettable 2027!</strong> 🌟</p>
+<div class="signature">With warm wishes,<br>Govind 💫</div>
 </div>
-<p class="hint">Jo bhi tumhara jawab ho, main uski respect karunga. 🌸</p>
-</section>
-<section class="page" id="page3">
-<div class="eyebrow">Ek nayi kahaani ki shuruaat?</div>
-<h1>Yayyy, <span>Vaishnavi!</span> 💞</h1>
-<div class="divider"><span class="heart">♥</span> ✨ <span class="heart">♥</span></div>
-<p>Agar tumne dil se YES kaha hai, toh mere liye ye moment bahut special hai. Thank you meri feelings ko samajhne ke liye.</p>
-<p>Ab hamari story ka matlab sirf bade-bade promises nahi—chhoti si care, hasi-mazaak, ek dusre ki baat sunna, mushkil waqt mein support karna aur har din ek dusre ko thoda aur samajhna hai.</p>
-<p><strong>Main chahta hoon ki hamari kahaani pyaar ke saath-saath respect, trust aur dosti se bhi bhari ho.</strong></p>
-<p>Chalo, dheere-dheere apni beautiful story likhte hain. 🌷</p>
-<div class="question">Tumhari smile hamesha bani rahe. 💗</div>
-<div class="buttons"><button class="secondary" onclick="goBack()">← Back</button></div>
-<p>— click here</p>
-<a class="linkbtn" href="https://govind-bots.github.io/About-webside/" target="_blank" rel="noopener">Hamari special website bhi dekho ✨</a>
-</section>
-<section class="page" id="page4">
-<div class="eyebrow">Tumhara jawab, meri respect</div>
-<h1><span>Koi baat nahi</span>, Vaishnavi 🌷</h1>
-<div class="divider">♡ ✦ ♡</div>
-<p>Main tumhe pasand karta hoon, isliye apni feelings batayi. Lekin main nahi chahta ki tum kisi pressure mein aakar haan kaho.</p>
-<p><strong>Tumhara khush aur comfortable rehna mere liye important hai.</strong> Agar tumhari feelings same nahi hain, toh main tumhare jawab ki respect karunga.</p>
-<p>Thank you meri baat padhne ke liye. Tumhare liye dil se best wishes. 💗</p>
-<p>— Tumhara Govind</p>
-<a class="linkbtn" href="https://govind-bots.github.io/About-webside/" target="_blank" rel="noopener">Meri purani special website dekho ✨</a>
-<div class="buttons">
-<button class="secondary" onclick="goBack()">← Back</button>
-
-</div>
-</section>
-<div class="footer">MADE WITH <span class="heart">♥</span> BY GOVIND</div>
-</section></main>
+<div class="footer">A NEW YEAR • A FRESH BEGINNING • 2027</div>
+</article></main>
 <script>
-const sky=document.getElementById('sky');
-const symbols=['♥','♡','✿','✧','🌸'];
-for(let i=0;i<28;i++){const el=document.createElement('span');el.className='float';el.textContent=symbols[Math.floor(Math.random()*symbols.length)];el.style.left=Math.random()*100+'%';el.style.fontSize=(13+Math.random()*20)+'px';el.style.animationDuration=(9+Math.random()*13)+'s';el.style.animationDelay=(-Math.random()*20)+'s';sky.appendChild(el)}
-let pageHistory=[];
-function showPage(id){const current=document.querySelector('.page.active');if(current && current.id!==id)pageHistory.push(current.id);document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo({top:0,behavior:'smooth'})}
-function goBack(){if(!pageHistory.length)return;const previous=pageHistory.pop();document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(previous).classList.add('active');window.scrollTo({top:0,behavior:'smooth'})}
+const stars=document.getElementById('stars');
+for(let i=0;i<85;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=(Math.random()*3)+'s';s.style.animationDuration=(1.5+Math.random()*3)+'s';stars.appendChild(s)}
+function burst(){for(let n=0;n<5;n++){const cx=10+Math.random()*80,cy=12+Math.random()*65;for(let i=0;i<24;i++){const p=document.createElement('i');p.className='spark';p.style.left=cx+'vw';p.style.top=cy+'vh';p.style.background=['#ffe8a8','#ffadd2','#c6b5ff','#ffffff'][i%4];const a=Math.PI*2*i/24,dist=45+Math.random()*90;p.style.setProperty('--x',Math.cos(a)*dist+'px');p.style.setProperty('--y',Math.sin(a)*dist+'px');document.body.appendChild(p);setTimeout(()=>p.remove(),1900)}}}
+function showWish(){document.getElementById('extra').classList.add('show');document.getElementById('wishButton').style.display='none';burst()}
+burst();setInterval(burst,4200);
 </script>
 </body>
 </html>
